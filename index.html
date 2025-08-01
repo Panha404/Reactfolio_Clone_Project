@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+  </head>
+  <body class="bg-gray-100">
+    <nav class="flex justify-center fixed z-999 w-full">
+      <ul
+        class="flex gap-10 bg-white shadow-lg py-4 px-10 rounded-full font-bold text-sm"
+      >
+        <li>
+          <a href="#" class="text-emerald-500 font-semibold px-2">Home</a>
+        </li>
+        <li>
+          <a href="#about" class="text-gray-700 hover:text-emerald-500 px-2"
+            >About</a
+          >
+        </li>
+        <li>
+          <a href="#projects" class="text-gray-700 hover:text-emerald-500 px-2"
+            >Projects</a
+          >
+        </li>
+        <li>
+          <a href="#articles" class="text-gray-700 hover:text-emerald-500 px-2"
+            >Articles</a
+          >
+        </li>
+        <li>
+          <a href="#contact" class="text-gray-700 hover:text-emerald-500 px-2"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <main
+      class="bg-white max-w-[1200px] mx-auto p-[5rem] rounded-lg shadow-lg mt-[2rem]"
+    >
+      <section>
+        <div class="flex">
+          <img
+            class="w-[50px] sm:w-[80px] rounded-full"
+            src="logo.png"
+            alt="logo_image"
+          />
+        </div>
+        <div class="flex items-center">
+          <div>
+            <h1 class="text-[45px] font-bold flex">
+              Full-stack web and mobile app developer, and amateur astronaut.
+            </h1>
+            <p class="max-w-[600px] text-gray-500 mt-4">
+              I am a backend developer with expertise in Node.js. I have
+              experience in building scalable, secure and reliable web
+              applications using various frameworks and technologies. I enjoy
+              solving complex problems and learning new skills. I am passionate
+              about creating high-quality code that follows best practices and
+              industry standards. I am always looking for new challenges and
+              opportunities to grow as a developer.
+            </p>
+          </div>
+          <div>
+            <img
+              class="rounded-[38px] w-[50rem] rotate-5"
+              src="homepage.jpg"
+              alt="homepage_image"
+            />
+          </div>
+          <div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+              <!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+              <path
+                d="M237.9 461.4C237.9 463.4 235.6 465 232.7 465C229.4 465.3 227.1 463.7 227.1 461.4C227.1 459.4 229.4 457.8 232.3 457.8C235.3 457.5 237.9 459.1 237.9 461.4zM206.8 456.9C206.1 458.9 208.1 461.2 211.1 461.8C213.7 462.8 216.7 461.8 217.3 459.8C217.9 457.8 216 455.5 213 454.6C210.4 453.9 207.5 454.9 206.8 456.9zM251 455.2C248.1 455.9 246.1 457.8 246.4 460.1C246.7 462.1 249.3 463.4 252.3 462.7C255.2 462 257.2 460.1 256.9 458.1C256.6 456.2 253.9 454.9 251 455.2zM316.8 72C178.1 72 72 177.3 72 316C72 426.9 141.8 521.8 241.5 555.2C254.3 557.5 258.8 549.6 258.8 543.1C258.8 536.9 258.5 502.7 258.5 481.7C258.5 481.7 188.5 496.7 173.8 451.9C173.8 451.9 162.4 422.8 146 415.3C146 415.3 123.1 399.6 147.6 399.9C147.6 399.9 172.5 401.9 186.2 425.7C208.1 464.3 244.8 453.2 259.1 446.6C261.4 430.6 267.9 419.5 275.1 412.9C219.2 406.7 162.8 398.6 162.8 302.4C162.8 274.9 170.4 261.1 186.4 243.5C183.8 237 175.3 210.2 189 175.6C209.9 169.1 258 202.6 258 202.6C278 197 299.5 194.1 320.8 194.1C342.1 194.1 363.6 197 383.6 202.6C383.6 202.6 431.7 169 452.6 175.6C466.3 210.3 457.8 237 455.2 243.5C471.2 261.2 481 275 481 302.4C481 398.9 422.1 406.6 366.2 412.9C375.4 420.8 383.2 435.8 383.2 459.3C383.2 493 382.9 534.7 382.9 542.9C382.9 549.4 387.5 557.3 400.2 555C500.2 521.8 568 426.9 568 316C568 177.3 455.5 72 316.8 72zM169.2 416.9C167.9 417.9 168.2 420.2 169.9 422.1C171.5 423.7 173.8 424.4 175.1 423.1C176.4 422.1 176.1 419.8 174.4 417.9C172.8 416.3 170.5 415.6 169.2 416.9zM158.4 408.8C157.7 410.1 158.7 411.7 160.7 412.7C162.3 413.7 164.3 413.4 165 412C165.7 410.7 164.7 409.1 162.7 408.1C160.7 407.5 159.1 407.8 158.4 408.8zM190.8 444.4C189.2 445.7 189.8 448.7 192.1 450.6C194.4 452.9 197.3 453.2 198.6 451.6C199.9 450.3 199.3 447.3 197.3 445.4C195.1 443.1 192.1 442.8 190.8 444.4zM179.4 429.7C177.8 430.7 177.8 433.3 179.4 435.6C181 437.9 183.7 438.9 185 437.9C186.6 436.6 186.6 434 185 431.7C183.6 429.4 181 428.4 179.4 429.7z"
+              />
+            </svg>
+          </div>
+        </div>
+        <div class="flex gap-4 mt-4 text-2xl text-gray-700">
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-github"></i>
+          <i class="fa-brands fa-stack-overflow"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-solid fa-envelopes-bulk"></i>
+        </div>
+      </section>
+
+      <section>
+        <div class="grid grid-cols-3 gap-[1rem] mt-[2rem] p-[1rem]">
+          <div class="p-[1rem] bg-white rounded-xl hover:bg-gray-50">
+            <img
+              class="w-[30px] mt-2"
+              src="8t24fjlz.png"
+              alt="java_script_image"
+            />
+            <h5 class="font-bold mt-3">Project 1</h5>
+            <p class="text-gray-500">
+              Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore
+              repellendus qui dicta nemo sit deleniti minima.
+            </p>
+            <a href="#" class="text-gray-500 mt-2 flex items-center gap-2">
+              <i class="fa fa-link"></i>
+              <span>View Project</span>
+            </a>
+          </div>
+          <div class="p-[1rem] bg-white rounded-xl hover:bg-gray-50">
+            <img class="w-[30px] mt-2" src="python.png" alt="python_image" />
+            <h5 class="font-bold mt-3">Project 1</h5>
+            <p class="text-gray-500">
+              Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore
+              repellendus qui dicta nemo sit deleniti minima.
+            </p>
+            <a href="#" class="text-gray-500 mt-2 flex items-center gap-2">
+              <i class="fa fa-link"></i>
+              <span>View Project</span>
+            </a>
+          </div>
+          <div class="p-[1rem] bg-white rounded-xl hover:bg-gray-50">
+            <img class="w-[30px] mt-2" src="html.png" alt="html_image" />
+            <h5 class="font-bold mt-3">Project 1</h5>
+            <p class="text-gray-500">
+              Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore
+              repellendus qui dicta nemo sit deleniti minima.
+            </p>
+            <a href="#" class="text-gray-500 mt-2 flex items-center gap-2">
+              <i class="fa fa-link"></i>
+              <span>View Project</span>
+            </a>
+          </div>
+          <div class="p-[1rem] bg-white rounded-xl hover:bg-gray-50">
+            <img
+              class="w-[30px] mt-2"
+              src="8t24fjlz.png"
+              alt="java_script_image"
+            />
+            <h5 class="font-bold mt-3">Project 1</h5>
+            <p class="text-gray-500">
+              Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore
+              repellendus qui dicta nemo sit deleniti minima.
+            </p>
+            <a href="#" class="text-gray-500 mt-2 flex items-center gap-2">
+              <i class="fa fa-link"></i>
+              <span>View Project</span>
+            </a>
+          </div>
+          <div class="p-[1rem] bg-white rounded-xl hover:bg-gray-50">
+            <img
+              class="w-[30px] mt-2"
+              src="8t24fjlz.png"
+              alt="java_script_image"
+            />
+            <h5 class="font-bold mt-3">Project 1</h5>
+            <p class="text-gray-500">
+              Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore
+              repellendus qui dicta nemo sit deleniti minima.
+            </p>
+            <a href="#" class="text-gray-500 mt-2 flex items-center gap-2">
+              <i class="fa fa-link"></i>
+              <span>View Project</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="mt-[2rem]">
+        <div class="grid grid-cols-2 gap-[2rem]">
+          <!-- article -->
+          <div class="p-[1.5rem] bg-white">
+            <!--card-->
+            <div class="mb-[1rem] p-[30px] hover:bg-gray-50 rounded-[18px]">
+              <small class="text-black-500 group-hover:text-black-600"
+                >|7 May 2023</small
+              >
+              <h3 class="font-bold mb-[1rem] mt-[0.5rem]">
+                The Benefits of cloud computing
+              </h3>
+              <p class="text-gray-400 text-sm mb-2">
+                cloud computing offers a range of Benefits, including cost
+                saving and increased flexibility . Find out why more businesses
+                are turning to the cloud
+              </p>
+              <a href="#" class="text-emerald-400 group-hover:text-emerald-500"
+                >Read article
+                <i class="fa-solid fa-angle-right"></i>
+              </a>
+            </div>
+            <div class="mb-[1rem] p-[30px] hover:bg-gray-50 rounded-[18px]">
+              <small class="text-black-500 group-hover:text-black-600"
+                >|7 May 2023</small
+              >
+              <h3 class="font-bold mb-[1rem] mt-[0.5rem]">
+                The Benefits of cloud computing
+              </h3>
+              <p class="text-gray-400 text-sm mb-2">
+                cloud computing offers a range of Benefits, including cost
+                saving and increased flexibility . Find out why more businesses
+                are turning to the cloud
+              </p>
+              <a href="#" class="text-emerald-400 group-hover:text-emerald-500"
+                >Read article
+                <i class="fa-solid fa-angle-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6"
+            >
+              <div class="flex items-center gap-2 mb-4">
+                <i class="fa-solid fa-briefcase"></i>
+                <span class="p-[0.5rem]">Work Experience</span>
+              </div>
+              <div class="bg-white rounded-2xl p-6">
+                <!-- Facebook -->
+                <div class="flex items-center mb-6">
+                  <img
+                    class="rounded-full w-8 h-8 shadow mr-4.5"
+                    src="facebook.png"
+                    alt="Facebook"
+                  />
+                  <div class="flex-1">
+                    <div class="font-semibold text-gray-700">Facebook</div>
+                    <div class="text-gray-400 text-sm">Software Engineer</div>
+                  </div>
+                  <div class="text-gray-300 text-sm">2019 - Present</div>
+                </div>
+                <!-- Twitter -->
+                <div class="flex items-center">
+                  <img
+                    class="rounded-full w-8 h-8 shadow mr-4.5"
+                    src="twitter.png"
+                    alt="Twitter"
+                  />
+                  <div class="flex-1">
+                    <div class="font-semibold text-gray-700">Twitter</div>
+                    <div class="text-gray-400 text-sm">Software Engineer</div>
+                  </div>
+                  <div class="text-gray-300 text-sm">2019 - Present</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mt-20 mb-8 border-t border-gray-500 pt-8">
+        <div class="flex items-center justify-between max-w-5xl mx-auto px-4">
+          <ul class="flex gap-10 text-base font-medium">
+            <li>
+              <a href="#" class="text-gray-600 hover:text-emerald-500">Home</a>
+            </li>
+            <li>
+              <a href="#" class="text-gray-600 hover:text-emerald-500">About</a>
+            </li>
+            <li>
+              <a href="#" class="text-gray-600 hover:text-emerald-500"
+                >Projects</a
+              >
+            </li>
+            <li>
+              <a href="#" class="text-gray-600 hover:text-emerald-500"
+                >Articles</a
+              >
+            </li>
+            <li>
+              <a href="#" class="text-gray-600 hover:text-emerald-500"
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <p class="text-gray-400 text-sm">
+            © 2025 Your Name. All Rights Reserved.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
